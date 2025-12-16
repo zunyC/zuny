@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>IESTP Zepita | Instituto de Educación Superior Tecnológico Público</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Arial, sans-serif;
+}
+body{
+    background:linear-gradient(180deg,#fff1e6,#fffaf0);
+}
+
+/* ===== HEADER ===== */
+header{
+    background:linear-gradient(90deg,#b30000,#ff3300,#b30000);
+    color:white;
+    border-bottom:8px solid #ffcc00;
+}
+.top-bar{
+    text-align:center;
+    padding:8px;
+    font-size:14px;
+    background:#800000;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:22px;
+    font-weight:bold;
+}
+.logo img{
+    width:50px;
+}
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    font-weight:600;
+    padding-bottom:5px;
+}
+.menu a:hover{
+    color:#ffcc00;
+    border-bottom:3px solid #ffcc00;
+}
+
+/* ===== SLIDER ===== */
+.slider{
+    position:relative;
+    height:400px;
+    overflow:hidden;
+    border-bottom:10px solid #ff9900;
+}
+.slide{
+    display:none;
+    width:100%;
+    height:400px;
+}
+.slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter:brightness(0.75);
+}
+.slide.active{
+    display:block;
+    animation:fade 1.2s;
+}
+@keyframes fade{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+/* ===== SECCIONES ===== */
+section{
+    padding:50px 8%;
+    background:white;
+    margin:30px auto;
+    width:90%;
+    border-radius:18px;
+    border:5px solid #ff3300;
+    box-shadow:0 12px 30px rgba(179,0,0,0.25);
+}
+h2{
+    color:#b30000;
+    margin-bottom:30px;
+    text-align:center;
+    letter-spacing:2px;
+    padding-bottom:10px;
+    border-bottom:5px solid #ffcc00;
+}
+
+/* ===== NOSOTROS ===== */
+#nosotros{
+    border-left:12px solid #ffcc00;
+}
+#nosotros p{
+    text-align:center;
+    font-size:16px;
+    line-height:1.7;
+}
+
+/* ===== PROGRAMAS ===== */
+#programas{
+    background:linear-gradient(180deg,#fff5eb,#ffffff);
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+.card{
+    background:white;
+    border:5px solid #b30000;
+    border-radius:18px;
+    overflow:hidden;
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#ff9900;
+}
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-bottom:5px solid #ffcc00;
+}
+.card-content{
+    padding:20px;
+    text-align:center;
+}
+.card-content h3{
+    color:#b30000;
+    margin-bottom:10px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+.card-content p{
+    font-size:14px;
+}
+
+/* ===== NOTICIAS ===== */
+#noticias{
+    background:linear-gradient(180deg,#fff9f0,#ffffff);
+    border-left:12px solid #ff9900;
+}
+.noticia{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:20px;
+    padding:15px;
+    border:4px dashed #ff3300;
+    border-radius:12px;
+    background:#fff4ec;
+}
+.noticia img{
+    width:120px;
+    height:80px;
+    object-fit:cover;
+    border-radius:6px;
+    border:4px solid #ffcc00;
+}
+
+/* ===== CONTACTO ===== */
+#contacto{
+    background:linear-gradient(180deg,#fff2e6,#ffffff);
+    border-left:12px solid #ffcc00;
+}
+#contacto p{
+    text-align:center;
+    font-size:15px;
+    margin-bottom:10px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#b30000;
+    color:white;
+    text-align:center;
+    padding:30px;
+    font-size:14px;
+    border-top:8px solid #ffcc00;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="top-bar">
+        Instituto de Educación Superior Tecnológico Público Zepita
+    </div>
+    <nav>
+        <div class="logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Graduation_hat.svg">
+            IESTP ZEPITA
+        </div>
+        <div class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#programas">Programas</a>
+            <a href="#noticias">Noticias</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+</header>
+
+<div class="slider" id="inicio">
+    <div class="slide active">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f">
+    </div>
+    <div class="slide">
+        <img src="https://images.unsplash.com/photo-1584697964403-bc8b1b3b03f8">
+    </div>
+    <div class="slide">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+    </div>
+</div>
+
+<section id="nosotros">
+    <h2>NOSOTROS</h2>
+    <p>
+        El Instituto de Educación Superior Tecnológico Público Zepita forma
+        profesionales técnicos competitivos, con valores, ética y compromiso
+        social, aportando al desarrollo regional y nacional.
+    </p>
+</section>
+
+<section id="programas">
+    <h2>PROGRAMAS DE ESTUDIO</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07">
+            <div class="card-content">
+                <h3>CONTABILIDAD</h3>
+                <p>Gestión contable y financiera.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+            <div class="card-content">
+                <h3>COMPUTACIÓN E INFORMÁTICA</h3>
+                <p>Desarrollo de sistemas y soporte TI.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+            <div class="card-content">
+                <h3>ADMINISTRACIÓN</h3>
+                <p>Gestión empresarial moderna.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="noticias">
+    <h2>NOTICIAS</h2>
+    <div class="noticia">
+        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+        <p>📌 Inicio del semestre académico 2025</p>
+    </div>
+    <div class="noticia">
+        <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66">
+        <p>📌 Proceso de matrícula abierto</p>
+    </div>
+    <div class="noticia">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+        <p>📌 Actividades institucionales</p>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>CONTACTO</h2>
+    <p><strong>Dirección:</strong> Zepita – Puno</p>
+    <p><strong>Correo:</strong> iestpzepita7@gmail.com</p>
+    <p><strong>Teléfono:</strong> 051-451294</p>
+</section>
+
+<footer>
+    © 2025 IESTP Zepita – Clon visual educativo
+</footer>
+
+<script>
+let slides = document.querySelectorAll('.slide');
+let i = 0;
+setInterval(()=>{
+    slides[i].classList.remove('active');
+    i = (i + 1) % slides.length;
+    slides[i].classList.add('active');
+}, 3500);
+</script>
+
+</body>
+</html>
